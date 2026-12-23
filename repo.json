@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 258,
+    "count": 259,
     "maxPage": 1,
-    "itemsTotal": 258
+    "itemsTotal": 259
   },
   "packages": [
     {
@@ -7522,6 +7522,14 @@
           "sha256": "a3819b34b7521bc7c0c624b0774490daf3bb236415edbd81513b7e0be1f189ba"
         },
         "ipkSize": 231066
-      }
+      },
+      {
+      "id": "org.webosbrew.woscap",
+      "title": "woscap",
+      "iconUri": "https://woscap.github.io/icon.png",
+      "manifestUrl": "https://github.com/woscap/woscap/releases/download/v0.2.19/org.webosbrew.woscap.manifest.json",
+      "shortDescription": "Stream and control your TV from your computer, like a built-in capture card",
+      "fullDescriptionUrl": "https://woscap.github.io/description.html"
+     }
   ]
 }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
