@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 257,
+    "count": 258,
     "maxPage": 1,
-    "itemsTotal": 257
+    "itemsTotal": 258
   },
   "packages": [
     {
@@ -7501,6 +7501,27 @@
       "iconUri": "https://raw.githubusercontent.com/matze19999/HyperDRM/main/app/icon.png",
       "manifestUrl": "https://raw.githubusercontent.com/matze19999/HyperDRM/main/HyperDRM.manifest.json",
       "shortDescription": "Ambient lighting for rooted LG webOS TVs with Hyperion or HyperHDR."
-    }
+    },
+    {
+      "id": "io.github.jubilantslips.couchclip",
+      "title": "CouchClip",
+      "iconUri": "https://raw.githubusercontent.com/jubilant-slips/couchclip/0.5.0/app/assets/icon130.png",
+      "shortDescription": "Save the last minute of your TV, and share it from your phone",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/jubilant-slips/couchclip/0.5.0/docs/description.html",
+      "manifest": {
+        "id": "io.github.jubilantslips.couchclip",
+        "version": "0.5.0",
+        "type": "web",
+        "title": "CouchClip",
+        "appDescription": "Save the last minute of your TV, and share it from your phone",
+        "iconUri": "https://raw.githubusercontent.com/jubilant-slips/couchclip/0.5.0/app/assets/icon130.png",
+        "sourceUrl": "https://github.com/jubilant-slips/couchclip",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/jubilant-slips/couchclip/releases/download/0.5.0/io.github.jubilantslips.couchclip_0.5.0_all.ipk",
+        "ipkHash": {
+          "sha256": "a3819b34b7521bc7c0c624b0774490daf3bb236415edbd81513b7e0be1f189ba"
+        },
+        "ipkSize": 231066
+      }
   ]
 }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
