@@ -7522,8 +7522,9 @@
           "sha256": "a3819b34b7521bc7c0c624b0774490daf3bb236415edbd81513b7e0be1f189ba"
         },
         "ipkSize": 231066
-      },
-      {
+      }
+    },
+    {
       "id": "org.webosbrew.woscap",
       "title": "woscap",
       "iconUri": "https://woscap.github.io/icon.png",
@@ -7532,4 +7533,4 @@
       "fullDescriptionUrl": "https://woscap.github.io/description.html"
       }
    ]
-}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+}
