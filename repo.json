@@ -6115,7 +6115,7 @@
         "version": "0.0.2",
         "type": "web",
         "title": "Quake III Arena Demo",
-        "appDescription": "Functioning Telnet running on LG webOS TV.",
+        "appDescription": "Quake III Arena Port. webOS 6+ supported only.",
         "iconUri": "https://raw.githubusercontent.com/itsRealM12C/itsrealm12c.github.io/refs/heads/main/Picsart_26-01-24_12-45-50-759.png",
         "sourceUrl": "https://github.com/itsRealM12C/itsrealm12c.github.io",
         "rootRequired": false,
